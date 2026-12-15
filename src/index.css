@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Bustone';
+    src: url(./asset/font/Bustone.woff2)format(woff2),
+        url(./asset/font/Bustone.woff)format(woff);
+}
+
+@font-face {
+    font-family: 'Brunson Rough';
+    src: url(./asset/font/BrunsonRough.woff2)format(woff2),
+        url(./asset/font/BrunsonRough.woff)format(woff);
+}
+
+body{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.nav{
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap:3rem;
+}
+
+.nav-item{
+    padding: .5rem;
+    
+}
+
+.nav-item button{
+    color: white;
+    border: none;
+    background: none;
+    font-family: 'Brunson Rough';
+    font-size: 3rem;
+}
+
+#content{
+    flex:1;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    justify-content: center;
+    overflow-y: auto;
+}
+
+#restaurant-infos{
+    height: 50%;
+    width: 80%;
+    color: white;
+    padding-left: 30%;
+    padding-bottom: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap:1.2rem;
+}
+
+#restaurant-infos #restaurant-name{
+    font-family: 'Bustone';
+    font-size: 6rem;
+}
+
+#restaurant-infos #restaurant-slogan{
+    font-family: 'Palatino Linotype',Georgia,serif;
+    font-size: 1.5rem;
+}
+
+#restaurant-infos #restaurant-button{
+    padding: 0.2rem 1rem ;
+    text-align: center;
+    font-family: 'Palatino Linotype',Georgia,serif;
+    font-weight: lighter;
+    font-size: 1.5rem;
+    color: black;
+    background-color: white;
+}
+
+#menu{
+    padding-top: 5vh;
+    padding-left: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+#menu section{
+    padding: 1rem;
+}
+
+#menu section h2{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2rem;
+    font-weight: bold;
+    border-bottom: 3px solid black;
+}
+
+#menu #dish{
+    font-size: 1.2rem;
+    padding: .5rem;
+    display: flex;
+    gap: 2rem;
+}
+
+#menu #dish #dash-line{
+    width: 300px;
+    height: 50%;
+    align-self: center;
+    border-bottom: 4px dashed #fff;
+}
+#about-info{
+    width: 60%;
+    color: white;
+    padding-left: 30%;
+    padding-bottom: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap:1.2rem;
+}
+#about-titlte{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+#about-content{
+    font-family: 'Palatino Linotype',Georgia,serif;
+    font-size: 1rem;
+}
